@@ -1,0 +1,107 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+/* practic set 1 */
+
+
+/* #box {
+    background-color: blue;
+}
+
+.heading {
+    color: red;
+}
+
+button {
+    background-color: grey;
+    color: black;
+} */
+
+/* practic set 2 */
+
+/* h1 {
+    color: rgb(18, 155, 200);
+    text-align: center;
+    text-decoration: underline rgb(96, 227, 14) ;
+    text-transform: capitalize;
+
+}
+
+.outer {
+    font-size: 25px;
+    color: red;
+    background-color: lightblue;
+}
+
+.inner {
+    font-size: 10px;
+    color: green;
+    background-color: lightcoral;
+} */
+
+/* practic set 3 */
+
+/* .container {
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border-radius: 50%;
+} */
+
+/* nav {
+    background-color: black;
+    color: white;
+    height: 60px;
+    display: flex;
+}
+
+.logo {
+    text-align: center;
+    font-size: 250px;
+} */
+
+
+/* practice set 6 */
+
+/* .navbar {
+    text-decoration: none;
+    color: black;
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li {
+    list-style-type: none;
+    color: red;
+    align-content: space-evenly;
+} */
+
+
+/* practic set 8 */
+
+
+.loder {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 20px solid rgb(21, 20, 21);
+    border-left: 20px solid rgb(62, 234, 5);
+     border-right: 20px solid rgb(62, 234, 5);
+    animation: spinAnimate 3s ease-in 0s 5 normal;
+}
+
+
+@keyframes spinAnimate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
